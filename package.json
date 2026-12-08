@@ -1,0 +1,27 @@
+{
+  "name": "flowops",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FLOWOPS - AI-Powered Employee Productivity Management System",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c teal,yellow \"node server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node server/test.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.4",
+    "vite": "^6.3.5"
+  }
+}

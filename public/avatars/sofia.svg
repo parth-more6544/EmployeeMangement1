@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sofia Alvarez avatar">
+  <rect width="120" height="120" rx="16" fill="#FDF7E2"/>
+  <circle cx="94" cy="26" r="12" fill="#FF7F73"/>
+  <circle cx="60" cy="48" r="22" fill="#FFCE32"/>
+  <path d="M24 114c0-21 16-36 36-36s36 15 36 36" fill="#0E6B62"/>
+  <text x="60" y="55" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="18" fill="#0B3B36">SA</text>
+</svg>

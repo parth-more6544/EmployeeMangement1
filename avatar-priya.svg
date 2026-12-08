@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Priya Nair avatar">
+  <rect width="120" height="120" rx="16" fill="#FDF2EE"/>
+  <rect x="78" y="14" width="28" height="28" rx="6" fill="#FF7F73"/>
+  <circle cx="60" cy="48" r="22" fill="#0E6B62"/>
+  <path d="M24 114c0-21 16-36 36-36s36 15 36 36" fill="#0B3B36"/>
+  <text x="60" y="55" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">PN</text>
+</svg>
